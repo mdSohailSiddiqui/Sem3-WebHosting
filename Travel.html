@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlobeTrek - Travel Booking Website</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f2f7f8;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        header {
+            background-color: #0077b6;
+            color: white;
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #023e8a;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            background-color: #48cae4;
+            color: #023e8a;
+        }
+
+        main {
+            padding: 2rem;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .hero {
+            background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin: 0;
+        }
+
+        .card {
+            background: white;
+            padding: 1.5rem;
+            margin-top: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .destination-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .destination {
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .destination img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .destination h3 {
+            margin: 0.5rem 0;
+        }
+
+        button {
+            background-color: #0077b6;
+            color: white;
+            border: none;
+            padding: 10px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #023e8a;
+        }
+
+        footer {
+            background-color: #023e8a;
+            color: white;
+            text-align: center;
+            padding: 0.75rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🌍 GlobeTrek Travel</h1>
+        <p>Your adventure starts here — find, plan, and book your next trip.</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Destinations</a>
+        <a href="#">Deals</a>
+        <a href="#">Book Now</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <h1>Discover the World with Us</h1>
+            <p>Exclusive deals on flights, hotels, and vacation packages.</p>
+            <button onclick="bookTrip()">Book Your Trip</button>
+        </section>
+
+        <section class="card">
+            <h2>Popular Destinations</h2>
+            <div class="destination-grid">
+                <div class="destination">
+                    <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad" alt="Paris">
+                    <h3>Paris, France</h3>
+                    <p>From €499 — City of Lights & Romance</p>
+                </div>
+
+                <div class="destination">
+                    <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d" alt="Tokyo">
+                    <h3>Tokyo, Japan</h3>
+                    <p>From €799 — Where tradition meets technology</p>
+                </div>
+
+                <div class="destination">
+                    <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad" alt="Bali">
+                    <h3>Bali, Indonesia</h3>
+                    <p>From €599 — Paradise for beach lovers</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Special Offers</h2>
+            <p>Limited-time deals for adventurous travelers. Book before they’re gone!</p>
+            <ul>
+                <li>🛫 20% off all flights to Europe</li>
+                <li>🏝️ Stay 4 nights, pay for 3 in select resorts</li>
+                <li>🏔️ Free city tours on all bookings above €1000</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Quick Booking</h2>
+            <form onsubmit="return submitBooking()">
+                <label>
+                    Destination:
+                    <input type="text" placeholder="Enter destination" required>
+                </label><br><br>
+                <label>
+                    Travel Date:
+                    <input type="date" required>
+                </label><br><br>
+                <label>
+                    Passengers:
+                    <input type="number" min="1" value="1" required>
+                </label><br><br>
+                <button type="submit">Search Flights</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 GlobeTrek Travel | All rights reserved</p>
+    </footer>
+
+    <script>
+        function bookTrip() {
+            alert("Redirecting to booking page...");
+        }
+
+        function submitBooking() {
+            alert("Searching for flights...");
+            return false; // Prevent actual form submission
+        }
+    </script>
+</body>
+</html>
